@@ -1,0 +1,12 @@
+{
+  "name": "orbyth-crm-api",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node api/crm/leads/upsert.js"
+  }
+}

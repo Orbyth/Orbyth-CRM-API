@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/crm/leads/upsert",
+      "destination": "/api/crm/leads/upsert"
+    }
+  ]
+}
